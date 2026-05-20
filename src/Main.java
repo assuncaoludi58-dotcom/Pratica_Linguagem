@@ -209,7 +209,7 @@ public class Main {
             System.out.println("\n=== ELIMINAR ALUNO ===");
 
             System.out.print("Matrícula do aluno: ");
-            String matricula = scanner.nextLine();
+            String matricula = scanner.next();
 
             Aluno aluno =
                     biblioteca.buscarAluno(matricula);
@@ -229,7 +229,8 @@ public class Main {
 
         System.out.println("\n=== CADASTRAR ALUNO ===");
 
-        System.out.print("Nome Completo: ");
+        System.out.print("Nome Completo: ")
+    ;
         String nome = scanner.next();
 
         System.out.print("Matrícula: ");
